@@ -1,0 +1,72 @@
+# PHP
+*.php~
+*.phtml
+.phar
+
+# Composer
+composer.lock
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.sql
+database.sqlite
+database.sqlite-wal
+
+# Cache
+cache/
+temp/
+tmp/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (if using frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+dist/
+build/
+
+# Session files
+sessions/
+*.sess
+
+# Uploads (but keep the directory structure)
+uploads/*
+!uploads/.gitkeep
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Testing
+coverage/
+.coverage
+
+# Sensitive files
+config/secrets.php
+.htpasswd
